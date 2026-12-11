@@ -1,0 +1,25 @@
+project:
+  type: book
+
+book:
+  title: "EPIC Data Server User Guide"
+  author: "EPIC"
+  date: today
+  sidebar:
+    logo: figs/EPIC_logo.jpg
+  chapters:
+    - index.qmd
+    - rule_of_use.qmd
+    - connect_server.qmd
+    - guideline.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+  pdf:
+    documentclass: scrreprt
+
+
+

@@ -1,0 +1,38 @@
+# Rule of Use {.unnumbered}
+
+The EPIC data server is a workspace where you can access multiple research resources. Some of the materials contain confidential and sensitive data; therefore, you should not violate any use rules to avoid causing harm to your research teams and yourself.
+
+## Data and Files Operations
+
+- Do not download, copy, or move datasets to any device or location outside the **E:/** drive on the server, including any locations under your personal user folder on the server, personal computers, external drives, or cloud storage. Most datasets available on the data server are confidential and can only be accessed and stored there.
+- Do not modify or delete files you did not create without asking the people who created or use them.
+- If you need to save a processed file, give it a proper name and save it in a location you and your collaborators agree on. Consult your project leader or team members to establish the most effective approach for managing and organizing the files used in your projects. You may also want to consider creating a text document (e.g., a readme.txt file) in the same location to briefly describe the file's purpose if specific information is unavailable.
+
+## Personal Space
+
+- You will have a personal user folder (**C:/Users/your-user-name**) on the server to store personal files. You can create new folders and files and save them anywhere under the user folder (e.g., **C:/Users/your-user-name/Desktop/your_file**).
+- However, due to hard disk capacity limitations, avoid saving large files in your personal space. You will be notified if you take up a significant amount of disk space.
+- If you need more storage space for a particular use, please contact us.
+
+## Resource Optimization
+
+- We encourage you to close open programs and files when you complete a task to release computational resources for others. Some datasets occupy a large amount of computer memory (e.g., the K-12 student coursework data saved in Stata format is now 50 GB and requires **100 GB** of computer memory just to load in Stata). Holding computer memory for an inactive task prevents other users from completing their tasks sooner.
+- If you work on a heavy task (e.g., running a complex statistical model with many variables and observations) that takes hours to complete, consider running it during non-peak hours, such as between 5 PM and 9 AM. For example, start the analysis before you call it a day and leave the computer to do the hard work overnight.
+
+## 📢 Log Out When Possible
+
+- The data server will reboot on a regular schedule, but an unplanned restart may be needed for hardware maintenance or security updates. To avoid unexpected data loss, save your files when you complete a task and log out of the data server when you will be away for a while.
+
+::: {.callout-note}
+When you see this window, it means the data server will automatically reboot over the weekend in one or two weeks.
+
+![](figs/reboot_message.PNG){fig-alt="restart_notification"}
+:::
+
+- When you log out, you release the computational resources to other active users.
+- How to sign out: Click on your account name in the **Windows Start Menu**, and click the **Sign out** option.
+
+![](figs/logout_small.jpg){fig-alt="log_out"}
+
+
+

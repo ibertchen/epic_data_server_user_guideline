@@ -1,0 +1,28 @@
+# Connect to EPIC Data Server {.unnumbered}
+
+## 🌐 The EPIC data server's IP is `35.8.169.175`
+
+## Connection Requirement
+
+- The EPIC data server requires a secure connection. 
+- If you are on the MSU campus and using MSU wireless service, you must connect to **MSUnet** to obtain a secure connection. Neither **MSUnet Guest** nor **eduroam** provides a secure connection, and you will not be able to access the data server if you connect to that SSID. 
+- A wired Ethernet connection on the MSU campus gets a secure connection. 
+- If you are connecting from outside the MSU campus network, you must use the **MSU VPN**. This involves installing the VPN client on your computer and using your MSU NetID to establish a secure connection. For more details, please refer to [this Knowledge Base page](https://tdx.msu.edu/TDClient/32/Portal/KB/Article/34/Virtual-Private-Network-VPN-Main-Article-List).
+
+## Remote Desktop Client
+
+The EPIC data server runs Microsoft Windows Server 2022, and you need a Remote Desktop Protocol (RDP) program to access it. Use your MSU NetID and password to connect to the data server. 
+
+> The username used to log in is the full email address (e.g., a12345@msu.edu) rather than the NetID only (e.g, a12345)
+
+Depending on the operating system, the following are the common options: 
+
+- Microsoft Windows: Use the built-in **Remote Desktop Connection** program.
+
+![](figs/win_remotedesktopconnection.jpg){fig-alt="windows_desktop_connection"}
+
+- Apple macOS: Use the **[Windows App](https://apps.apple.com/us/app/windows-app/id1295203466)** program downloaded from the Mac App Store. In the app, select the **Add PC** option to create a remote desktop connection. 
+
+![](figs/mac_windowsapp.jpg){fig-alt="mac_windows_app"}
+
+- Linux: Several RDP clients are available. Choose one that fits your distribution.

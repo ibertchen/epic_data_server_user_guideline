@@ -1,0 +1,53 @@
+# Data Management and Coding Practices {.unnumbered}
+
+::: {.callout-note}
+This section is under construction. 
+
+You can check this PowerPoint file for the details. [New Server User Training.pptx](files/new_server_user_training.pptx)
+:::
+
+## Key Takeaways
+
+### Data security
+
+Do not save, download, copy, or move datasets to any devise or location outside the E:/ driver on the server. **Violating this rule could jeopardize EPIC’s data sharing agreement and ability to conduct research**. 
+
+### Server care
+
+Log out when you are not actively using the server or running code. Avoid running unusually large or computationally-intensive projects at busy times when many users are on the server. **Violating this rule could crash or damage the server, cause you and others to lose unsaved work, and make the server temporarily inaccessible to everyone**. 
+
+### Replicability
+
+Write, annotate, name, label, and organize your do-files and project folders such that a new researcher could easily find, understand, and run your code and yield the same results, or yield equivalent results using updated source data. **Violating this rule could jeopardize EPIC researchers’ publications, professional reputations, and sanity**.
+
+## Folder structure 
+
+- **Data management**: Data intake, panel creation, audits.
+- **General use data**: Panels that are appropriate for most analyses.
+- **Restricted use data**: Panels that should be used with caution (and only with permission). 
+- **Projects**: Project-specific folders formerly kept in `E:/EPIC/Data/`. 
+- **Resources**: Tutorials, do-file templates, sample project folder. 
+
+![](figs/data_structure.png){alt-alt="data_structure"}
+
+### Principle 1
+
+Every project folder should contain the following subfolders:
+
+1. do-file 
+2. log_files
+3. process_files
+4. output
+5. source_files
+
+![](figs/folder_structure.png){alt-alt="folder_structure"}
+
+### Principle 2
+
+The only data imported into a project folder are: 
+
+1. Raw MERI files
+2. General Use Files
+3. Other raw files placed in the project source folder with fuyll documentation
+
+

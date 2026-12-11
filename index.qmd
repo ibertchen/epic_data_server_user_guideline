@@ -1,0 +1,18 @@
+# Preface {.unnumbered}
+
+This is the EPIC data server user guide.
+
+This document includes three sections:
+
+- The rule of use
+- How to access the EPIC data server
+- Data management and coding practices 
+
+
+# Feedback 
+
+Any feedback or suggestions for improvement are welcome. 
+
+- If you have questions about the rules or data stored on the server, please contact Tara Kilbride (kilbrid9@msu.edu)
+-If you have any technical issues connecting to or using the server, pleae contact Wei-Chu Chen (chenwe76@msu.edu)
+- If you have any suggestions for the data management nad coding practices, please contact Salem Rogers (roger409@msu.edu)
