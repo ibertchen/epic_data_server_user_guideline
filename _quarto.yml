@@ -2,7 +2,7 @@ project:
   type: book
 
 book:
-  title: "EPIC Data Server User Guide"
+  title: "EPIC Data Server User Guideline"
   author: "EPIC"
   date: today
   sidebar:
