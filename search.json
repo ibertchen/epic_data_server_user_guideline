@@ -114,7 +114,7 @@
     "href": "guideline.html#folder-structure",
     "title": "Data Management and Coding Practices",
     "section": "Folder structure",
-    "text": "Folder structure\n\nData management: Data intake, panel creation, audits.\nGeneral use data: Panels that are appropriate for most analyses.\nRestricted use data: Panels that should be used with caution (and only with permission).\nProjects: Project-specific folders formerly kept in E:/EPIC/Data/.\nResources: Tutorials, do-file templates, sample project folder.\n\n\n\nPrinciple 1\nEvery project folder should contain the following subfolders:\n\ndo-file\nlog_files\nprocess_files\noutput\nsource_files\n\n\n\n\nPrinciple 2\nThe only data imported into a project folder are:\n\nRaw MERI files\nGeneral Use Files\nOther raw files placed in the project source folder with fuyll documentation",
+    "text": "Folder structure\n\nData management: Data intake, panel creation, audits.\nGeneral use data: Panels that are appropriate for most analyses.\nRestricted use data: Panels that should be used with caution (and only with permission).\nProjects: Project-specific folders formerly kept in E:/EPIC/Data/.\nResources: Tutorials, do-file templates, sample project folder.\n\n\n\nPrinciple 1\nEvery project folder should contain the following subfolders:\n\ndo-file\nlog_files\nprocess_files\noutput\nsource_files\n\n\n\n\nPrinciple 2\nThe only data imported into a project folder are:\n\nRaw MERI files\nGeneral Use Files\nOther raw files placed in the project source folder with fuyll documentation\n\n\n\n\n\n\n\nTip\n\n\n\n\n✅ Set up appropriate file paths for different data sources.\n\n\n\nAvoid using very long file paths, as they easily cause issues.",
     "crumbs": [
       "Data Management and Coding Practices"
     ]
