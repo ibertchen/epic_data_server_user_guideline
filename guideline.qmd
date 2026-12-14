@@ -50,4 +50,12 @@ The only data imported into a project folder are:
 2. General Use Files
 3. Other raw files placed in the project source folder with fuyll documentation
 
+::: {.callout-tip}
+- ✅ Set up appropriate file paths for different data sources.
 
+![](figs/principle_2_1.png){alt="principle_2_1"}
+
+- Avoid using very long file paths, as they easily cause issues.
+
+![](figs/principle_2_2.jpg){alt="principle_2_2"}
+:::
