@@ -30,6 +30,7 @@ Write, annotate, name, label, and organize your do-files and project folders suc
 
 ![](figs/data_structure.png){alt-alt="data_structure"}
 
+
 ### Principle 1
 
 Every project folder should contain the following subfolders:
@@ -41,6 +42,8 @@ Every project folder should contain the following subfolders:
 5. source_files
 
 ![](figs/folder_structure.png){alt-alt="folder_structure"}
+
+---
 
 ### Principle 2
 
@@ -55,7 +58,73 @@ The only data imported into a project folder are:
 
 ![](figs/principle_2_1.png){alt="principle_2_1"}
 
-- Avoid using very long file paths, as they easily cause issues.
+- ❌ Avoid using very long file paths, as they easily cause issues.
 
 ![](figs/principle_2_2.jpg){alt="principle_2_2"}
+:::
+
+---
+
+### Principle 3
+
+When using a process file, you must add a comment with the name of the do-file that created it.
+
+::: {.callout-tip}
+- ✅ Note the name of the do-file that created the process file in a comment.
+
+![](figs/principle_3_1.png){alt="principle_3_1"}
+
+- ❌ Do not use a process file without documenting the source.
+![](figs/principle_3_2.png){alt="principle_3_2"}
+:::
+
+---
+
+### Principle 4
+
+Every **source file folder** must contain a **Read Me** with full documentation for each file.
+
+![](figs/principle_4_1.png){alt="principle_4_1"}
+
+![The example content of a readme.txt file](figs/principle_4_2.png){alt="principle_4_2"}
+
+---
+
+### Principle 5
+
+- Name process files that must be updated with new collections of data using the following convention: `rb3panel_s22.dta`, `rb3panel_f22.dta`, etc.
+
+- Name the do file that makes the process file with the same name as the resulting process file (Example: `rb3panel_f23.do` creates `rb3panel_f23.dta`).
+
+::: {.callout-tip}
+- ✅ Name process files and do-files consistently to avoid confusion.
+
+![](figs/principle_5_1.png){alt="principle_5_1"}
+
+- ❌ Avoid naming process files and do-files inconsistently
+![](figs/principle_5_2.png){alt="principle_5_2"}
+:::
+
+---
+
+### Principle 6
+
+A process file that gets updated with each new collection and has multiple contributing process files should have a bookmark titled **UPDATE** with each place an updated process file is needed or any place the code needs to change with each collection (perhaps changing the _max year_ in a loop).
+
+![Titling **Update** with each place an updated process file is needed](figs/principle_6_1.png){alt="principle_6_1"}
+
+---
+
+### Principle 7
+
+Name any process file that won't result in calamity if deleted `temp_blahblah.dta`.
+
+:::{.callout-tip}
+- ✅ Name process files that can be deleted without consequence with a `temp_` prefix.
+
+![](figs/principle_7_1.png){alt="principle_7_1"}
+
+- ❌ Avoid not using the `temp_` prefix for a temporary process file.
+
+![](figs/principle_7_2.png){alt="principle_7_2"}
 :::
