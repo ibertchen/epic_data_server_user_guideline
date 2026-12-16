@@ -161,6 +161,11 @@ ul.task-list li input[type="checkbox"] {
   <ul class="collapse">
   <li><a href="#principle-1" id="toc-principle-1" class="nav-link" data-scroll-target="#principle-1">Principle 1</a></li>
   <li><a href="#principle-2" id="toc-principle-2" class="nav-link" data-scroll-target="#principle-2">Principle 2</a></li>
+  <li><a href="#principle-3" id="toc-principle-3" class="nav-link" data-scroll-target="#principle-3">Principle 3</a></li>
+  <li><a href="#principle-4" id="toc-principle-4" class="nav-link" data-scroll-target="#principle-4">Principle 4</a></li>
+  <li><a href="#principle-5" id="toc-principle-5" class="nav-link" data-scroll-target="#principle-5">Principle 5</a></li>
+  <li><a href="#principle-6" id="toc-principle-6" class="nav-link" data-scroll-target="#principle-6">Principle 6</a></li>
+  <li><a href="#principle-7" id="toc-principle-7" class="nav-link" data-scroll-target="#principle-7">Principle 7</a></li>
   </ul></li>
   </ul>
 </nav>
@@ -237,6 +242,7 @@ Note
 <li>source_files</li>
 </ol>
 <p><img src="figs/folder_structure.png" class="img-fluid" data-alt-alt="folder_structure"></p>
+<hr>
 </section>
 <section id="principle-2" class="level3">
 <h3 class="anchored" data-anchor-id="principle-2">Principle 2</h3>
@@ -261,9 +267,108 @@ Tip
 </ul>
 <p><img src="figs/principle_2_1.png" class="img-fluid" alt="principle_2_1"></p>
 <ul>
-<li>Avoid using very long file paths, as they easily cause issues.</li>
+<li>❌ Avoid using very long file paths, as they easily cause issues.</li>
 </ul>
 <p><img src="figs/principle_2_2.jpg" class="img-fluid" alt="principle_2_2"></p>
+</div>
+</div>
+<hr>
+</section>
+<section id="principle-3" class="level3">
+<h3 class="anchored" data-anchor-id="principle-3">Principle 3</h3>
+<p>When using a process file, you must add a comment with the name of the do-file that created it.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>✅ Note the name of the do-file that created the process file in a comment.</li>
+</ul>
+<p><img src="figs/principle_3_1.png" class="img-fluid" alt="principle_3_1"></p>
+<ul>
+<li>❌ Do not use a process file without documenting the source. <img src="figs/principle_3_2.png" class="img-fluid" alt="principle_3_2"></li>
+</ul>
+</div>
+</div>
+<hr>
+</section>
+<section id="principle-4" class="level3">
+<h3 class="anchored" data-anchor-id="principle-4">Principle 4</h3>
+<p>Every <strong>source file folder</strong> must contain a <strong>Read Me</strong> with full documentation for each file.</p>
+<p><img src="figs/principle_4_1.png" class="img-fluid" alt="principle_4_1"></p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figs/principle_4_2.png" class="img-fluid figure-img"></p>
+<figcaption>The example content of a readme.txt file</figcaption>
+</figure>
+</div>
+<hr>
+</section>
+<section id="principle-5" class="level3">
+<h3 class="anchored" data-anchor-id="principle-5">Principle 5</h3>
+<ul>
+<li><p>Name process files that must be updated with new collections of data using the following convention: <code>rb3panel_s22.dta</code>, <code>rb3panel_f22.dta</code>, etc.</p></li>
+<li><p>Name the do file that makes the process file with the same name as the resulting process file (Example: <code>rb3panel_f23.do</code> creates <code>rb3panel_f23.dta</code>).</p></li>
+</ul>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>✅ Name process files and do-files consistently to avoid confusion.</li>
+</ul>
+<p><img src="figs/principle_5_1.png" class="img-fluid" alt="principle_5_1"></p>
+<ul>
+<li>❌ Avoid naming process files and do-files inconsistently <img src="figs/principle_5_2.png" class="img-fluid" alt="principle_5_2"></li>
+</ul>
+</div>
+</div>
+<hr>
+</section>
+<section id="principle-6" class="level3">
+<h3 class="anchored" data-anchor-id="principle-6">Principle 6</h3>
+<p>A process file that gets updated with each new collection and has multiple contributing process files should have a bookmark titled <strong>UPDATE</strong> with each place an updated process file is needed or any place the code needs to change with each collection (perhaps changing the <em>max year</em> in a loop).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="figs/principle_6_1.png" class="img-fluid figure-img"></p>
+<figcaption>Titling <strong>Update</strong> with each place an updated process file is needed</figcaption>
+</figure>
+</div>
+<hr>
+</section>
+<section id="principle-7" class="level3">
+<h3 class="anchored" data-anchor-id="principle-7">Principle 7</h3>
+<p>Name any process file that won’t result in calamity if deleted <code>temp_blahblah.dta</code>.</p>
+<div class="callout callout-style-default callout-tip callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+Tip
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li>✅ Name process files that can be deleted without consequence with a <code>temp_</code> prefix.</li>
+</ul>
+<p><img src="figs/principle_7_1.png" class="img-fluid" alt="principle_7_1"></p>
+<ul>
+<li>❌ Avoid not using the <code>temp_</code> prefix for a temporary process file.</li>
+</ul>
+<p><img src="figs/principle_7_2.png" class="img-fluid" alt="principle_7_2"></p>
 </div>
 </div>
 
